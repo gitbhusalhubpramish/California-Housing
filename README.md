@@ -4,7 +4,7 @@ In this project I have applied Decision tree fro mscratch in [California Housing
 
 <img src="visual.jpg"/>
 
-This is what the losses(mse) of model in different depth looks like. I have rendered this in the [preview](https://california-housing-decision-tree.streamlit.app/)
+This is what the losses(mse) of model in different depth looks like. I have rendered this in the [preview](https://netflix-churn.prit.hackclub.app/)
 
 ## Small intro to Decision Tree
 
