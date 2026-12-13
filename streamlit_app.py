@@ -109,5 +109,5 @@ with st.form(key="test"):
 	
 	data = pd.DataFrame({"median_income":mdinc, "total_rooms": ttlrm, "housing_median_age": housingage}, index=[0])
 	
-	pred = data.apply(lambda x: runtree(tree,x),axis=1)
+	pred = data.apply(lambda x: run_tree(tree,x),axis=1)
 
