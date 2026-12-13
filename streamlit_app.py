@@ -106,8 +106,12 @@ with st.form(key="test"):
 	mdinc = st.number_input("mid income($)")
 	ttlrm = st.number_input("total rooms")
 	housingage = st.number_input("housing median age")
-	
+	submit = st.form_submit_button("Predict")
+
+if submit:	
 	data = pd.DataFrame({"median_income":mdinc, "total_rooms": ttlrm, "housing_median_age": housingage}, index=[0])
 	
 	pred = data.apply(lambda x: run_tree(tree,x),axis=1)
-
+	st.write('''your house prediction is''', pred[0])
+)
+	
