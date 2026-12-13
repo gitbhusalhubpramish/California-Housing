@@ -107,7 +107,7 @@ with st.form(key="test"):
 	ttlrm = st.number_input("total rooms")
 	housingage = st.number_input("housing median age")
 	
-	data = pd.Dataframe({"median_income":mdinc, "total_rooms": ttlrm, "housing_median_age": housingage}, index=[0])
+	data = pd.DataFrame({"median_income":mdinc, "total_rooms": ttlrm, "housing_median_age": housingage}, index=[0])
 	
 	pred = data.apply(lambda x: runtree(tree,x),axis=1)
 
