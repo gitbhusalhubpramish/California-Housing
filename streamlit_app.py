@@ -113,5 +113,5 @@ if submit:
 	
 	pred = data.apply(lambda x: run_tree(tree,x),axis=1)
 	st.write('''your house prediction is''', pred[0])
-)
+
 	
