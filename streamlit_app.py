@@ -7,7 +7,7 @@ import os
 import graphviz
 import re
 
-st.set_page_config(page_title="California Housing")
+st.set_page_config(page_title="California Housing", page_icon="dataset-cover.jpg")
 
 path = kagglehub.dataset_download("camnugent/california-housing-prices", "housing.csv")
 
