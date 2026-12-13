@@ -94,3 +94,20 @@ st.write('''- $y$ is the true data''')
 st.write('''The loss of tree with different loss(1-10) is:''')
 
 st.line_chart(error["mse"])
+
+def run_tree(node,x):
+	if node.value is not None:
+		return node.value
+	if x[node.feature]<=node.trashold:
+		return run_tree(node.left, x)
+	return run_tree(node.right, x)
+
+with st.form(key="test"):
+	mdinc = st.number_input("mid income($)")
+	ttlrm = st.number_input("total rooms")
+	housingage = st.number_input("housing median age")
+	
+	data = pd.Dataframe({"median_income":mdinc, "total_rooms": ttlrm, "housing_median_age": housingage}, index=[0])
+	
+	pred = data.apply(lambda x: runtree(tree,x),axis=1)
+
